@@ -16,11 +16,14 @@ How can Gaia Industries help reshape urban development while maintaining high et
 
 ### Item 1.C.1 Strategy with Ethical Impacts and Ethical Safeguards
 C.1: OKRs (Key Milestones/Checkpoints)
-**OKR 1:** Integrate Gaia Industries’ carbon-capturing materials into 100 construction projects across 3 major U.S. cities by 2026.
+
+OKR 1:  Integrate Gaia Industries’ carbon-capturing materials into 100 construction projects across 3 major U.S. cities by 2026.
 Metric: Number of projects using our materials, tracked yearly.
-**OKR 2: **Achieve 90% accuracy in tracking carbon captured by Gaia materials.
+
+OKR 2:  Achieve 90% accuracy in tracking carbon captured by Gaia materials.
 Metric: Accuracy rate determined by the data collected from cloud-based systems and on-site sensors.
-**OKR 3: **Achieve 80% user satisfaction based on a survey of homebuyers and renters living in buildings constructed with Gaia materials.
+
+OKR 3:  Achieve 80% user satisfaction based on a survey of homebuyers and renters living in buildings constructed with Gaia materials.
 Metric: Customer satisfaction score from post-construction surveys.
 
 ### Item 1.C.2: Metrics for Success
