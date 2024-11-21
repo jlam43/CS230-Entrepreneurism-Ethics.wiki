@@ -10,7 +10,6 @@ How can we make carbon capture technology accessible to large-scale construction
 What ethical considerations arise from storing and managing environmental data?
 How can Gaia Industries help reshape urban development while maintaining high ethical standards?
 
-C. Strategy with Ethical Impacts and Ethical Safeguards
 Item 1.C.1 Strategy with Ethical Impacts and Ethical Safeguards
 
 C.1: OKRs (Key Milestones/Checkpoints)
@@ -25,6 +24,7 @@ OKR 3: Achieve 80% user satisfaction based on a survey of homebuyers and renters
 Gaia Industries prioritizes user satisfaction to ensure our materials meet the practical and aesthetic needs of homeowners and renters. By 2026, we aim to achieve an 80% satisfaction rate based on surveys distributed to residents of buildings constructed with our materials. These surveys will assess factors such as comfort, durability, and overall satisfaction with the living environment. To maintain objectivity, responses will be collected from a diverse demographic, encompassing varying economic backgrounds, geographies, and experiences. High satisfaction rates will not only affirm the usability and appeal of our materials but also encourage adoption by other construction firms. This feedback loop ensures continuous improvement and alignment with market needs, driving sustainable growth and fostering long-term customer loyalty.
 
 Item 1.C.2: Metrics for Success
+
 OKR 1 Metric:
 Success for integrating Gaia Industries’ carbon-capturing materials into 100 construction projects will be tracked using a combination of quarterly sales reports, signed contracts, material deliveries, and project completion records. This multi-faceted approach ensures that each stage of our process—from securing partnerships with construction firms to the actual implementation of our materials—is carefully monitored. By tracking these metrics, we can identify trends, assess the effectiveness of our sales strategies, and address any challenges promptly. Progress will be reported transparently to stakeholders, demonstrating our commitment to meeting our goals on schedule while driving environmental impact in key urban markets.  
 
@@ -35,8 +35,6 @@ To measure the accuracy of carbon capture tracking, Gaia Industries will impleme
 OKR 3 Metric:
 Customer satisfaction will be evaluated through surveys distributed to homeowners and tenants living in buildings constructed with Gaia materials. These surveys will measure satisfaction on a 1-100% scale, with an 80% average or higher considered successful. To ensure diverse representation, surveys will be conducted with individuals from various economic backgrounds, geographies, and housing types, reducing potential biases. The feedback will help Gaia Industries refine its materials to better meet user needs, ensuring that our products are not only environmentally impactful but also highly valued by the communities they serve. By focusing on user satisfaction, we reinforce our commitment to creating eco-friendly, user-centered solutions.
 
-
-Item 1.C.3: Ethical Impacts/Issues
 Item 1.C.3: Ethical Impacts/Issues
 OKR 1 Ethical Issue:
 Expanding Gaia Industries’ operations into multiple cities raises concerns about environmental justice, particularly in ensuring that our eco-friendly materials are accessible to all communities, regardless of income level. The risk exists that sustainable housing developments could become concentrated in wealthier areas, leaving low-income neighborhoods excluded from the environmental and economic benefits of green construction. This disparity could deepen existing inequalities, contradicting our mission to create widespread positive environmental impact. Addressing this issue requires intentional strategies to ensure that all communities, especially those historically underserved, have access to the advantages of our technology, fostering inclusivity in sustainable development.  
@@ -49,6 +47,7 @@ The satisfaction survey presents the risk of bias, as the respondents—primaril
 
 
 Item 1.C.4: Ethical Safeguards
+
 OKR 1 Safeguard:
 To address the ethical concern of environmental justice, Gaia Industries will actively collaborate with non-profit organizations and government programs focused on affordable housing. These partnerships will ensure that eco-friendly building materials are accessible to low-income communities, helping to balance the environmental and economic benefits of our technology. Additionally, we will implement a sliding-scale pricing model for environmentally friendly construction projects in underprivileged areas. By tailoring our pricing to match the financial capacity of these communities, we aim to prevent sustainable housing from becoming a privilege of wealthier regions. This safeguard is essential to maintaining equity and inclusivity as we expand into multiple cities, ensuring that every community benefits from our innovations.
 OKR 2 Safeguard:
