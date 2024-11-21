@@ -14,6 +14,7 @@ C. Strategy with Ethical Impacts and Ethical Safeguards
 Item 1.C.1 Strategy with Ethical Impacts and Ethical Safeguards
 
 C.1: OKRs (Key Milestones/Checkpoints)
+
 OKR 1: Integrate Gaia Industries’ carbon-capturing materials into 100 construction projects across 3 major U.S. cities by 2026.
 Gaia Industries aims to establish a significant footprint in the construction industry by integrating our carbon-capturing materials into 100 projects within major metropolitan areas such as New York, San Francisco, and Chicago by 2026. This goal emphasizes the scalability and adaptability of our innovative materials for diverse construction needs, including residential, commercial, and public infrastructure projects. We will track our progress through quarterly reports detailing contracts signed, material deliveries, and project completions, ensuring a systematic approach to growth. By targeting key urban centers, we aim to maximize our environmental impact, showcase the efficiency of our products, and position ourselves as leaders in the green construction market. This objective aligns with our mission to combat climate change by promoting the widespread adoption of sustainable materials.  
 
@@ -23,7 +24,6 @@ Ensuring accurate measurement of carbon captured by our materials is vital for e
 OKR 3: Achieve 80% user satisfaction based on a survey of homebuyers and renters living in buildings constructed with Gaia materials.
 Gaia Industries prioritizes user satisfaction to ensure our materials meet the practical and aesthetic needs of homeowners and renters. By 2026, we aim to achieve an 80% satisfaction rate based on surveys distributed to residents of buildings constructed with our materials. These surveys will assess factors such as comfort, durability, and overall satisfaction with the living environment. To maintain objectivity, responses will be collected from a diverse demographic, encompassing varying economic backgrounds, geographies, and experiences. High satisfaction rates will not only affirm the usability and appeal of our materials but also encourage adoption by other construction firms. This feedback loop ensures continuous improvement and alignment with market needs, driving sustainable growth and fostering long-term customer loyalty.
 
-Item 1.C.2: Metrics for Success
 Item 1.C.2: Metrics for Success
 OKR 1 Metric:
 Success for integrating Gaia Industries’ carbon-capturing materials into 100 construction projects will be tracked using a combination of quarterly sales reports, signed contracts, material deliveries, and project completion records. This multi-faceted approach ensures that each stage of our process—from securing partnerships with construction firms to the actual implementation of our materials—is carefully monitored. By tracking these metrics, we can identify trends, assess the effectiveness of our sales strategies, and address any challenges promptly. Progress will be reported transparently to stakeholders, demonstrating our commitment to meeting our goals on schedule while driving environmental impact in key urban markets.  
