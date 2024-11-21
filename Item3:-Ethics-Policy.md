@@ -1,1 +1,2 @@
-# Ethics Policy
+# A. Core Items
+# B. Board
