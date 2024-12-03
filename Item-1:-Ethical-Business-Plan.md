@@ -10,7 +10,7 @@ We aim to transform waste into sustainable construction materials, Gaia Industri
 The concept behind Gaia Industries was born from highschool where I took an AP Environmental Science class and this class became an eye opening experience. It taught me how our environment is abused and exploited everyday. During my time in environmental science me and my group was tasked to do a project where we would provide bikes for students to use instead of a car. We also encouraged our school to carpool or walk to school to reduce individual carbon footprint by using less fossil fuels. 
 
 ## B.3. Mission
-Gaia Industries aims to revolutionize the construction industry by integrating sustainable building materials that actively capture and store carbon. By 2040, we strive to have our products incorporated in 20% of homes in the United States, with a focus on eco-friendly housing developments in major cities like New York and San Francisco.
+By 2040, we strive to have our products incorporated in 20% of homes in the United States, with a focus on eco-friendly housing developments in major cities like New York and San Francisco.
 Our mission is to minimize the environmental impact of urban development by providing construction materials that not only reduce carbon emissions but also actively capture and store it. We value sustainability, innovation, and transparency in how we handle environmental data. Our purpose is to contribute to a healthier planet while offering economic benefits to our stakeholders through cutting-edge green technology.
 
 ## B.4. Key Questions
